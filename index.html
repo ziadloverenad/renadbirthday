@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عيد ميلاد ريناد</title>
+<meta name="claude:search" content="صفحة تهنئة عيد ميلاد بالعربي لريناد. تفتح الهدية وتطفي شمعة على التورتة وتسمع أغنية. ألوان وردي وبنفسجي.">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffd9e6;--ink:#43164f;--hot:#d6246e;--card:#fff6f9;--gold:#ffb627;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a0d33;--ink:#ffe3ee;--hot:#ff6aa6;--card:#3d1749;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a0d33;--ink:#ffe3ee;--hot:#ff6aa6;--card:#3d1749;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,sans-serif;text-align:center;overflow-x:hidden}
+main{max-width:460px;margin:auto;padding:48px 20px}
+h1{font:400 clamp(3.5rem,18vw,6rem)/1.2 Lalezar,Tajawal,sans-serif;color:var(--hot);margin:0}
+p{font-size:1.2rem;line-height:1.8}
+button,a.btn{display:inline-block;font:700 1.1rem Tajawal,sans-serif;background:var(--hot);color:var(--bg);border:0;border-radius:99px;padding:14px 32px;cursor:pointer;text-decoration:none;margin:8px}
+[hidden]{display:none!important}
+.cake{background:var(--card);border-radius:24px;padding:24px 12px;margin:24px 0}
+.candles{display:grid;grid-template-columns:1fr;justify-items:center}
+.c{background:none;margin:0;padding:0;border-radius:8px;height:90px;width:80px;position:relative}
+.c:before{content:"";position:absolute;bottom:0;left:50%;width:8px;height:36px;margin-left:-4px;background:repeating-linear-gradient(45deg,var(--hot) 0 5px,#fff 5px 10px)}
+.c:after{content:"";position:absolute;bottom:40px;left:50%;width:14px;height:20px;margin-left:-7px;background:var(--gold);border-radius:50% 50% 50% 50%/65% 65% 35% 35%;box-shadow:0 0 12px var(--gold)}
+.c.out:after{opacity:0}
+i{position:fixed;top:-12px;width:9px;height:14px;animation:fall 3s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){i{display:none}}
+.gift{background:none;padding:0;margin:40px auto;display:block;width:180px;height:170px;position:relative;border-radius:12px}
+.gift span{position:absolute;background:linear-gradient(90deg,var(--hot) 42%,var(--gold) 42% 58%,var(--hot) 58%)}
+.base{left:12px;bottom:0;width:156px;height:110px;border-radius:0 0 12px 12px}
+.lid{left:0;top:26px;width:180px;height:36px;border-radius:8px;box-shadow:0 5px 8px #0004;transition:transform .9s,opacity .9s;z-index:1}
+.lid:before,.lid:after{content:"";position:absolute;bottom:100%;width:28px;height:18px;border:9px solid var(--gold);border-radius:50%}
+.lid:before{right:50%}.lid:after{left:50%}
+.gift:not(.open){animation:shake 1.6s infinite}
+.gift.open .lid{transform:translate(70px,-150px) rotate(35deg);opacity:0}
+@keyframes shake{0%,70%,100%{transform:rotate(0)}76%,88%{transform:rotate(-5deg)}82%,94%{transform:rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){.gift{animation:none!important}}
+h2{font:400 2.2rem Lalezar,Tajawal,sans-serif;color:var(--hot);margin:32px 0 8px}
+.balloons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 6px}
+.b{width:74px;height:92px;margin:0 0 14px;padding:0;border-radius:50%;position:relative;font-size:2rem;animation:bob 3s ease-in-out infinite alternate}
+.b:after{content:"";position:absolute;top:100%;left:50%;width:2px;height:22px;background:var(--ink)}
+.b.pop{animation:none;background:none}.b.pop:after{display:none}
+@keyframes bob{to{transform:translateY(-10px)}}
+summary{font-weight:700;font-size:1.2rem;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.b{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<section id="intro">
+  <p>في هدية صغيرة مستنياكي</p>
+  <h1>ريناد</h1>
+  <button id="open" class="gift" aria-label="افتحي الهدية"><span class="lid"></span><span class="base"></span></button>
+  <p>دوسي على الصندوق عشان تفتحي الهدية</p>
+</section>
+<section id="party" hidden>
+  <h1>ريناد</h1>
+  <p>كل سنة وانتي طيبة يا أحلى أخت<br>١٥ سنة من الضحك والحلاوة</p>
+  <div class="cake">
+    <div class="candles" id="candles"></div>
+    <p id="msg" aria-live="polite">اتمني أمنية، ودوسي على الشمع عشان تطفيها</p>
+  </div>
+  <h2>فرقعي البلالين</h2>
+  <div class="balloons" id="balloons"></div>
+  <p id="wish" aria-live="polite">كل بلونة مستخبي فيها حاجة ليكي</p>
+  <details class="cake"><summary>جواب من زياد، افتحيه</summary>
+    <p>ريناد، كبرتي وبقيتي ١٥ سنة، وأنا لسه شايفك أختي الصغيرة. وجودك في البيت بيفرق، وضحكتك بتحلي اليوم. يارب سنتك الجديدة تبقى كلها فرحة، وأحلامك تتحقق واحد ورا التاني. وأنا دايمًا في ضهرك.</p>
+  </details>
+  <h2>جهاز قياس الحلاوة</h2>
+  <button id="scan">قيسي حلاوتك</button>
+  <meter id="meter" min="0" max="100" value="0" style="width:100%;height:28px"></meter>
+  <p id="level" aria-live="polite"></p>
+  <h2>ليكي شهادة</h2>
+  <button id="award">استلمي الشهادة</button>
+  <div class="cake" id="cert" hidden style="border:6px double var(--gold)">
+    <p>🏆<br><b>شهادة أحلى أخت</b><br>تُمنح إلى <b>ريناد</b><br>لأنها منورة البيت بقالها ١٥ سنة<br>التوقيع: زياد</p>
+  </div>
+  <h2>١٥ قلب لـ ١٥ سنة</h2>
+  <button id="heart">ابعتي قلب</button>
+  <p id="count" aria-live="polite"></p>
+  <button id="again">شغلي اللحن تاني</button>
+  <p>من أخوكي زياد</p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function confetti(){for(let n=0;n<70;n++){const e=document.createElement('i');e.style.cssText=`left:${Math.random()*100}vw;background:${['#d6246e','#ffb627','#7b4dff','#2ec4b6'][n%4]};animation-delay:${Math.random()}s`;document.body.append(e);setTimeout(()=>e.remove(),4500)}}
+$('open').onclick=()=>{if($('open').classList.contains('open'))return;$('open').classList.add('open');confetti();setTimeout(()=>{$('intro').hidden=true;$('party').hidden=false},1000);play()};
+let left=1;
+for(let n=1;n<=1;n++){const b=document.createElement('button');b.className='c';b.setAttribute('aria-label','طفي الشمعة');b.onclick=()=>{if(b.classList.contains('out'))return;b.classList.add('out');if(!--left){$('msg').textContent='أمنيتك في الطريق. كل سنة وانتي منورة حياتنا';confetti()}};$('candles').append(b)}
+function play(){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;const x=new A();x.resume();let t=x.currentTime+.3;
+'392:.75 392:.25 440:1 392:1 523:1 494:2 392:.75 392:.25 440:1 392:1 587:1 523:2 392:.75 392:.25 784:1 659:1 523:1 494:1 440:2 698:.75 698:.25 659:1 523:1 587:1 523:3'.split(' ').forEach(n=>{const[f,d]=n.split(':').map(Number),len=d*.5,o=x.createOscillator(),g=x.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.3,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(g).connect(x.destination);o.start(t);o.stop(t+len);t+=len})}
+[['#d6246e','🌸','أحلى أخت في الدنيا'],['#7b4dff','⭐','شاطرة وهتوصلي لكل اللي نفسك فيه'],['#127c72','😂','ضحكتك بتعدي أي يوم وحش'],['#c2410c','🍫','ليكي عندي شوكولاتة'],['#1d4ed8','💖','بحبك حتى وإنتي بتغلسي عليا']].forEach(([c,icon,text],n)=>{const b=document.createElement('button');b.className='b';b.style.background=c;b.style.animationDelay=n*.4+'s';b.setAttribute('aria-label','فرقعي البلونة '+(n+1));b.onclick=()=>{b.classList.add('pop');b.textContent=icon;$('wish').textContent=text};$('balloons').append(b)});
+$('again').onclick=()=>{play();confetti()};
+$('scan').onclick=()=>{let v=0;$('scan').disabled=true;const t=setInterval(()=>{$('meter').value=v+=4;$('level').textContent=v+'٪';if(v>=100){clearInterval(t);$('scan').disabled=false;$('level').textContent='الجهاز باظ من كتر الحلاوة 😂';confetti()}},70)};
+$('award').onclick=()=>{$('cert').hidden=false;confetti()};
+let hearts=0;
+$('heart').onclick=()=>{if(hearts<15)hearts++;$('count').textContent='❤️'.repeat(hearts)+(hearts===15?' كل سنة وانتي حبيبة قلبنا':'')};
+</script>
+</body>
+</html>
